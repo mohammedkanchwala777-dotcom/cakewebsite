@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#faf6f0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Velvet &amp; Crumb — Artisan Bakery &amp; Custom Cakes" />
+  <meta property="og:description" content="Handcrafted artisan cakes for birthdays, weddings, and joyful celebrations. Eggless options available." />
+  <meta property="og:image" content="images/hero-cake.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Velvet &amp; Crumb — Artisan Bakery &amp; Custom Cakes" />
+  <meta name="twitter:description" content="Handcrafted artisan cakes for birthdays, weddings, and joyful celebrations." />
+  <meta name="twitter:image" content="images/hero-cake.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Velvet & Crumb Artisan Patisserie",
+    "description": "Handcrafted artisan cakes for birthdays, weddings, and celebrations.",
+    "telephone": "+91-76009-05153",
+    "email": "hello@velvetandcrumb.in",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "24 Blossom Lane, Indiranagar",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "KA",
+      "postalCode": "560038",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 10:00-21:00"
+  }
+  </script>
+  <title>Velvet &amp; Crumb — Artisan Bakery &amp; Custom Cakes</title>
+  <meta name="description" content="Handcrafted artisan cakes for birthdays, weddings, and joyful celebrations. Eggless options available. Order directly via WhatsApp." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Velvet & Crumb Home">
+        <span class="brand-mark">V&amp;C</span>
+        <span class="brand-text">
+          <strong>Velvet &amp; Crumb</strong>
+          <small>Artisan Patisserie</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#menu">Menu</a>
+        <a href="#custom-order">Custom Order</a>
+        <a href="#blogs">Journal</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html" class="nav-admin-link">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Baked fresh every morning</p>
+          <h1 class="hero-title">
+            Handcrafted Cakes for <em>Sweetest</em> Celebrations
+          </h1>
+          <p class="hero-subtitle">
+            Small-batch artisan sponges layered with Belgian chocolate, real fruit compotes, and velvety buttercream. Eggless &amp; bespoke designs made to order.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#custom-order" class="btn btn-secondary">Design a Custom Cake</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>100%</strong>
+              <span>Freshly Baked</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <strong>Eggless</strong>
+              <span>Options Daily</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <strong>4.9 ★</strong>
+              <span>500+ Happy Events</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <picture>
+              <source srcset="images/hero-cake.webp" type="image/webp" />
+              <img src="images/hero-cake.jpg" width="800" height="1000" alt="Ivory vanilla bean buttercream cake with fresh figs, raspberries, and edible flowers" />
+            </picture>
+          </div>
+          <div class="hero-floating-card">
+            <span class="floating-dot"></span>
+            <div>
+              <strong>Signature Vanilla Berry</strong>
+              <span>Chef's Seasonal Bestseller</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights" aria-label="Bakery highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L14.5 9H22L16 13.5L18.5 21L12 16.5L5.5 21L8 13.5L2 9H9.5L12 2Z"/></svg>
+          </div>
+          <div>
+            <h3>Premium Ingredients</h3>
+            <p>Cultured butter, Madagascar vanilla &amp; Belgian couverture.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div>
+            <h3>100% Eggless Available</h3>
+            <p>Light, moist eggless sponges crafted with equal care.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h3>Same-Day Delivery</h3>
+            <p>Select signature cakes ready within 4 hours of ordering.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <div>
+            <h3>Easy WhatsApp Order</h3>
+            <p>Send your cart or custom idea directly in one tap.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cake Menu & Filter Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Our Signature Collection</p>
+          <h2 class="section-title">Crafted to Delight</h2>
+          <p class="section-subtitle">Choose your favorite flavor, pick your preferred weight, and add it to your cart for effortless WhatsApp checkout.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter cakes by category">
+          <button id="filter-all" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" aria-controls="cakeGrid" tabindex="0">All Cakes</button>
+          <button id="filter-birthday" class="filter-btn" data-filter="birthday" role="tab" aria-selected="false" aria-controls="cakeGrid" tabindex="-1">Birthday</button>
+          <button id="filter-wedding" class="filter-btn" data-filter="wedding" role="tab" aria-selected="false" aria-controls="cakeGrid" tabindex="-1">Wedding</button>
+          <button id="filter-eggless" class="filter-btn" data-filter="eggless" role="tab" aria-selected="false" aria-controls="cakeGrid" tabindex="-1">Eggless</button>
+          <button id="filter-chocolate" class="filter-btn" data-filter="chocolate" role="tab" aria-selected="false" aria-controls="cakeGrid" tabindex="-1">Chocolate</button>
+        </div>
+
+        <div class="cake-grid" id="cakeGrid" role="tabpanel" aria-labelledby="filter-all">
+          <!-- Cards rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Cake Order Section -->
+    <section class="custom-section" id="custom-order">
+      <div class="container custom-grid">
+        <div class="custom-info">
+          <p class="eyebrow">Bespoke Creations</p>
+          <h2 class="section-title">Order a Custom Cake</h2>
+          <p class="section-subtitle">
+            Planning a milestone birthday, intimate wedding, or baby shower? Share your dream flavor and theme, and our pastry chefs will bring it to life.
+          </p>
+
+          <ol class="steps-list">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <strong>Share Your Vision</strong>
+                <p>Tell us the occasion, flavor, weight, and any message or color palette you love.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <strong>Instant WhatsApp Confirmation</strong>
+                <p>Submit the form to send your order details directly to our baker on WhatsApp.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <strong>Freshly Baked &amp; Delivered</strong>
+                <p>We bake your cake fresh for your celebration date and deliver it right to your door.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="custom-form-card">
+          <form id="customOrderForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customerName">Your Name *</label>
+                <input type="text" id="customerName" name="customerName" placeholder="e.g. Priya Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="customerPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="customerPhone" name="customerPhone" placeholder="e.g. +91 76009 05153" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="occasion">Occasion</label>
+                <select id="occasion" name="occasion">
+                  <option value="Birthday">Birthday</option>
+                  <option value="Wedding">Wedding</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Baby Shower">Baby Shower</option>
+                  <option value="Corporate Event">Corporate Event</option>
+                  <option value="Other Celebration">Other Celebration</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="flavor">Cake Flavor</label>
+                <select id="flavor" name="flavor">
+                  <option value="Belgian Dark Chocolate">Belgian Dark Chocolate</option>
+                  <option value="Classic Red Velvet">Classic Red Velvet</option>
+                  <option value="Rose & Pistachio">Rose &amp; Pistachio</option>
+                  <option value="Salted Caramel Biscoff">Salted Caramel Biscoff</option>
+                  <option value="Vanilla Bean & Fresh Berry">Vanilla Bean &amp; Fresh Berry</option>
+                  <option value="Custom Flavor (specify in notes)">Custom Flavor</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customWeight">Weight</label>
+                <select id="customWeight" name="customWeight">
+                  <option value="0.5 kg (Serves 4-6)">0.5 kg (Serves 4–6)</option>
+                  <option value="1 kg (Serves 8-12)" selected>1 kg (Serves 8–12)</option>
+                  <option value="1.5 kg (Serves 12-16)">1.5 kg (Serves 12–16)</option>
+                  <option value="2 kg (Serves 18-24)">2 kg (Serves 18–24)</option>
+                  <option value="3 kg+ Tiered Cake">3 kg+ Tiered Cake</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="deliveryDate">Delivery Date *</label>
+                <input type="date" id="deliveryDate" name="deliveryDate" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cakeMessage">Message on Cake</label>
+              <input type="text" id="cakeMessage" name="cakeMessage" placeholder="e.g. Happy 25th Birthday, Aarav!" maxlength="60" />
+            </div>
+
+            <div class="form-group">
+              <label for="designNotes">Design Ideas / Theme / Allergies</label>
+              <textarea id="designNotes" name="designNotes" rows="3" placeholder="Tell us about colors, floral style, topper preference, or dietary notes..."></textarea>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="isEggless" name="isEggless" checked />
+              <span class="checkbox-custom"></span>
+              <span>Make this cake <strong>100% Eggless</strong></span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.31-1.94 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.19-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              Send Custom Order on WhatsApp
+            </button>
+          </form>
+
+          <div class="form-feedback" id="formFeedback" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs / Bakery Journal Section -->
+    <section class="blogs-section" id="blogs">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Bakery Journal</p>
+          <h2 class="section-title">Stories, Tips &amp; Recipes</h2>
+          <p class="section-subtitle">Explore our baking secrets, flavor pairing guides, and seasonal cake inspiration straight from our kitchen.</p>
+        </div>
+
+        <div class="blogs-grid" id="blogsGrid">
+          <!-- Blog cards rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Sweet Words</p>
+          <h2 class="section-title">Loved by Our Customers</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">“The Rose &amp; Pistachio eggless cake stole the show at my mother's birthday! Not overly sweet, super moist, and looked straight out of a magazine.”</p>
+            <div class="reviewer">
+              <strong>Ananya Mehta</strong>
+              <span>Ordered Eggless Rose &amp; Pistachio</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">“We ordered a three-tier floral wedding cake through WhatsApp and the team made every step effortless. Our guests are still talking about the chocolate truffle layer.”</p>
+            <div class="reviewer">
+              <strong>Rohan &amp; Kriti</strong>
+              <span>Custom Wedding Tiered Cake</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-text">“The Salted Caramel Biscoff cake arrived right on time in gorgeous packaging. Rich, balanced flavor and genuinely artisan quality. My new go-to bakery!”</p>
+            <div class="reviewer">
+              <strong>Siddharth Verma</strong>
+              <span>Ordered 1 kg Caramel Biscoff</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand-light">
+          <span class="brand-mark">V&amp;C</span>
+          <span class="brand-text">
+            <strong>Velvet &amp; Crumb</strong>
+            <small>Artisan Patisserie</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          Baking timeless memories with pure butter, honest ingredients, and delicate craftsmanship. Available for celebrations big and small.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit Our Bakery</h4>
+        <p>24 Blossom Lane, Indiranagar<br />Bengaluru, KA 560038</p>
+        <p class="footer-hours">Open Daily: 10:00 AM – 9:00 PM</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#menu">Cake Menu</a></li>
+          <li><a href="#custom-order">Custom Order</a></li>
+          <li><a href="#blogs">Bakery Journal</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="policies.html">Privacy, Terms &amp; Allergens</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <p><a href="tel:+917600905153">+91 76009 05153</a></p>
+        <p><a href="mailto:hello@velvetandcrumb.in">hello@velvetandcrumb.in</a></p>
+        <a href="https://wa.me/917600905153?text=Hi%20Velvet%20%26%20Crumb!%20I%20would%20like%20to%20order%20a%20cake." target="_blank" rel="noopener" class="footer-wa-link">
+          Chat on WhatsApp →
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Velvet &amp; Crumb Artisan Patisserie. All rights reserved.</p>
+      <p class="footer-note">Note: Update the WhatsApp phone number in <code>script.js</code> with your own business number.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <h2>Your Cart</h2>
+        <p id="cartItemSummary">0 items selected</p>
+      </div>
+      <button class="icon-close-btn" id="closeCartBtn" aria-label="Close shopping cart">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartItems">
+      <!-- Cart items rendered by script.js -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-note-group">
+        <label for="cartNote">Cake Message / Delivery Note (optional)</label>
+        <input type="text" id="cartNote" placeholder="e.g. Happy Birthday! Delivery by 6 PM" />
+      </div>
+
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+      <p class="cart-tax-note">Taxes &amp; delivery calculated upon WhatsApp confirmation.</p>
+
+      <button class="btn btn-primary btn-full btn-whatsapp" id="whatsappCheckoutBtn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.31-1.94 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.15-.19-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+        </svg>
+        Order on WhatsApp
+      </button>
+      <button class="btn-link-muted" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Blog Reader Modal -->
+  <div class="modal-backdrop" id="blogModalBackdrop" hidden>
+    <article class="blog-modal" role="dialog" aria-modal="true" aria-labelledby="blogModalTitle">
+      <button class="icon-close-btn blog-modal-close" id="closeBlogModalBtn" aria-label="Close article">✕</button>
+      <div class="blog-modal-image">
+        <img id="blogModalImage" src="" alt="" />
+      </div>
+      <div class="blog-modal-content">
+        <div class="blog-meta-row">
+          <span class="badge badge-featured" id="blogModalCategory"></span>
+          <span id="blogModalDate"></span>
+          <span>•</span>
+          <span id="blogModalReadTime"></span>
+        </div>
+        <h2 id="blogModalTitle"></h2>
+        <p class="blog-modal-author" id="blogModalAuthor"></p>
+        <div class="blog-modal-body" id="blogModalBody"></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
