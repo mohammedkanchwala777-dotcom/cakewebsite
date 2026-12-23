@@ -189,6 +189,48 @@ function cloneData(value) {
   return JSON.parse(JSON.stringify(value));
 }
 
+function migrateImagePath(path) {
+  const knownImages = {
+    "images/chocolate-truffle.jpg": "images/chocolate-truffle.webp",
+    "images/red-velvet.jpg": "images/red-velvet.webp",
+    "images/rose-pistachio.jpg": "images/rose-pistachio.webp",
+    "images/caramel-biscoff.jpg": "images/caramel-biscoff.webp",
+    "images/hero-cake.jpg": "images/hero-cake.webp",
+    "images/wedding-cake.jpg": "images/wedding-cake.webp",
+  };
+  return knownImages[path] || path;
+}
+
+function isCakeRecord(cake) {
+  return (
+    cake &&
+    typeof cake === "object" &&
+    typeof cake.id === "string" &&
+    typeof cake.name === "string" &&
+    cake.prices &&
+    typeof cake.prices === "object" &&
+    !Array.isArray(cake.prices)
+  );
+}
+
+function isBlogRecord(post) {
+  return (
+    post &&
+    typeof post === "object" &&
+    typeof post.id === "string" &&
+    typeof post.title === "string"
+  );
+}
+
+function isOrderRecord(order) {
+  return (
+    order &&
+    typeof order === "object" &&
+    typeof order.id === "string" &&
+    typeof order.customer === "string"
+  );
+}
+
 function readStorage(key, fallback) {
   try {
     const raw = localStorage.getItem(key);
@@ -201,17 +243,6 @@ function readStorage(key, fallback) {
     return cloneData(fallback);
   }
 
-  function migrateImagePath(path) {
-    const knownImages = {
-      "images/chocolate-truffle.jpg": "images/chocolate-truffle.webp",
-      "images/red-velvet.jpg": "images/red-velvet.webp",
-      "images/rose-pistachio.jpg": "images/rose-pistachio.webp",
-      "images/caramel-biscoff.jpg": "images/caramel-biscoff.webp",
-      "images/hero-cake.jpg": "images/hero-cake.webp",
-      "images/wedding-cake.jpg": "images/wedding-cake.webp",
-    };
-    return knownImages[path] || path;
-  }
 }
 
 function writeStorage(key, value) {
@@ -225,7 +256,13 @@ function writeStorage(key, value) {
 
 // Public Data API
 function getCakes() {
-  return readStorage(STORAGE_KEYS.CAKES, DEFAULT_CAKES).map((cake) => ({
+  const stored = readStorage(STORAGE_KEYS.CAKES, DEFAULT_CAKES);
+  if (!Array.isArray(stored)) return cloneData(DEFAULT_CAKES);
+
+  const valid = stored.filter(isCakeRecord);
+  if (stored.length > 0 && valid.length === 0) return cloneData(DEFAULT_CAKES);
+
+  return valid.map((cake) => ({
     ...cake,
     image: migrateImagePath(cake.image),
   }));
@@ -236,7 +273,13 @@ function saveCakes(cakes) {
 }
 
 function getBlogs() {
-  return readStorage(STORAGE_KEYS.BLOGS, DEFAULT_BLOGS).map((post) => ({
+  const stored = readStorage(STORAGE_KEYS.BLOGS, DEFAULT_BLOGS);
+  if (!Array.isArray(stored)) return cloneData(DEFAULT_BLOGS);
+
+  const valid = stored.filter(isBlogRecord);
+  if (stored.length > 0 && valid.length === 0) return cloneData(DEFAULT_BLOGS);
+
+  return valid.map((post) => ({
     ...post,
     image: migrateImagePath(post.image),
   }));
@@ -247,7 +290,12 @@ function saveBlogs(blogs) {
 }
 
 function getOrders() {
-  return readStorage(STORAGE_KEYS.ORDERS, DEFAULT_ORDERS);
+  const stored = readStorage(STORAGE_KEYS.ORDERS, DEFAULT_ORDERS);
+  if (!Array.isArray(stored)) return cloneData(DEFAULT_ORDERS);
+
+  const valid = stored.filter(isOrderRecord);
+  if (stored.length > 0 && valid.length === 0) return cloneData(DEFAULT_ORDERS);
+  return valid;
 }
 
 function saveOrders(orders) {

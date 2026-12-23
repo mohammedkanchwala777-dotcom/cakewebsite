@@ -79,6 +79,7 @@ loginForm.addEventListener("submit", (e) => {
     checkAuth();
   } else {
     loginError.hidden = false;
+    loginError.textContent = "Incorrect password. Please try again.";
   }
 });
 
@@ -574,7 +575,6 @@ document.addEventListener("change", (e) => {
   }
 });
 
-// Sync if storefront submits an order in another tab
 window.addEventListener("storage", (e) => {
   if (Object.values(STORAGE_KEYS).includes(e.key)) {
     renderAll();

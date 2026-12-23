@@ -581,6 +581,13 @@ customOrderForm.addEventListener("submit", (e) => {
     return;
   }
 
+  if (deliveryDate < todayStr) {
+    formFeedback.hidden = false;
+    formFeedback.className = "form-feedback error";
+    formFeedback.textContent = "Delivery date cannot be in the past.";
+    return;
+  }
+
   if (phoneDigits.length < 10 || phoneDigits.length > 15) {
     formFeedback.hidden = false;
     formFeedback.className = "form-feedback error";
@@ -675,12 +682,12 @@ document.addEventListener("keydown", (e) => {
 
 // Live sync if Admin Panel updates localStorage in another tab
 window.addEventListener("storage", (e) => {
-  if (e.key === STORAGE_KEYS.CAKES) {
-    cakes = getCakes();
-    renderCakes();
+  if (e.key === STORAGE_KEYS.CAKES) renderCakes();
+  if (e.key === STORAGE_KEYS.BLOGS) renderBlogs();
+  if (e.key === STORAGE_KEYS.CART) {
+    cart = readStorage(STORAGE_KEYS.CART, []);
     renderCart();
   }
-  if (e.key === STORAGE_KEYS.BLOGS) renderBlogs();
 });
 
 // Initial Render

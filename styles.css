@@ -83,6 +83,11 @@ button {
   background: none;
 }
 
+:focus-visible {
+  outline: 3px solid rgba(184, 147, 90, 0.75);
+  outline-offset: 3px;
+}
+
 .container {
   width: min(1180px, 100% - 2.5rem);
   margin-inline: auto;
@@ -1576,5 +1581,19 @@ button {
   .custom-form-card,
   .blog-modal-content {
     padding: 1.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
